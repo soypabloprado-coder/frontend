@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoBarber - Sistema de Citas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>NeoBarber</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#citas">Reservar Cita</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenido a NeoBarber</h2>
+      <p>Tu barbería moderna con estilo y puntualidad.</p>
+      <img src="img/logo.png" alt="Barbería NeoBarber">
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <ul>
+        <li>Corte clásico</li>
+        <li>Afeitado profesional</li>
+        <li>Arreglo de barba</li>
+        <li>Coloración masculina</li>
+      </ul>
+    </section>
+
+    
+
+    
+    <section class="appointment-form">
+      <label for="barber">Selecciona un Barbero:</label>
+      <select id="barber">
+        <option value="Juan">Juan</option>
+        <option value="Pedro">Pedro</option>
+        <option value="Ana">Ana</option>
+         <option value="Tatay">tatay</option>
+          <option value="Chacho">Chacho</option>
+          <option value="Johnny sins">Johnny sins</option>
+          <option value="freddy">Freddy</option>
+      </select>
+
+      <label for="service">Selecciona un Servicio:</label>
+      <select id="service">
+        <option value="Corte clásico">Corte clásico</option>
+        <option value="AAfeitado profesional">Afeitado profesional</option>
+        <option value="Arreglo de barba">Arreglo de barba</option>
+        <option value="Coloración masculina">Coloración masculina</option>
+      </select>
+
+      <label for="date">Selecciona la Fecha:</label>
+      <input type="date" id="date" min="2025-10-28" required>
+
+      <label for="time">Selecciona la Hora:</label>
+      <input type="time" id="time" required>
+
+      <button class="btn" onclick="reserveAppointment()">Reservar Cita</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 NeoBarber - Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
